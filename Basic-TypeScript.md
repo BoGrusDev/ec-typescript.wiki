@@ -13,7 +13,9 @@
 * let allIsOk: boolean = true;
 
 ### array
-
+* let goal: goal[] = [4, 7, 12];
+* let namn: Array<string>;
+* let products: Array<myObject>
 
 ### any
 ### enum
