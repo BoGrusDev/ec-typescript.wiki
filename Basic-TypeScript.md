@@ -8,7 +8,7 @@ JavaScript är ganska bra som det är och du kanske undrar. Behöver jag verklig
 * Det kommande Angular 2-ramverket är skrivet i TypeScript och det rekommenderas att utvecklare använder språket i sina projekt också.
 * Angular 2 är en av de hetaste ramarna just nu och använder sig av TypeScript.
 
-## Statisk typning
+# Statisk typning
 
 En mycket särskiljande egenskap hos TypeScript är stöd för statisk typing. Det betyder att du kan deklarera typerna av variabler, och kompilatorn kommer att se till att de inte tilldelas felaktiga typer av värden. Om typdeklarationer utelämnas kommer de automatiskt att härledas från din kod.
 
@@ -44,12 +44,12 @@ Här är några av de vanligaste datatyperna:
 -	Any - En variabel med den här typen kan ha dess värde inställt på en sträng, ett tal eller något annat.
 
 
-### Exempel
-#### string
+## Exempel
+### string
 * let firstName:string = "Kalle";
 * let lastName:string = "Karlsson";
 
-#### number
+### number
 * let age: number = 40:
 * let price: number = 525.50;
 * let goals = 123;
@@ -68,20 +68,20 @@ Här är några av de vanligaste datatyperna:
 * notSure = "maybe a string instead";
 * notSure = false; // okay, definitely a boolean
 
-#### enum
+### enum
 
-#### void
+### void
 
-#### tuple
+### tuple
 
-#### null and undefined
+### null and undefined
 
-#### never
+### never
 
-## type assertions
+# type assertions
 
-## Interfaces
+# Interfaces
 
-## Function
+# Function
 
-## Classes
+# Classes
