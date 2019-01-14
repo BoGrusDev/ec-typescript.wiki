@@ -267,6 +267,33 @@ fetch("service/service.php?action=GetList")
 
 ## POST exempel
 ```
+var param:any  =  {};
+    param._action = "Update";
+    param._todo_id = toDo.toDoId;
+    // Text att updatera
+    param.todo = "Ring och beställ plank";
+    param.status = "p";
+    
+    fetch("service/", { 
+        method: "POST",
+        mode: "cors",
+        cache: "no-cache",
+        credentials: "same-origin",
+        headers: {
+            "Content-Type": "application/json; charset=utf-8"
+        },
+        redirect: "follow",
+        referrer: "no-referrer",
+        body: JSON.stringify(param)
+    }) 
+    .then(function (response) {
+        return response.json();
+        console.log('OK');
+    })     
+    .catch(function (error) {
+        console.log(error.message);
+    });
+}
 ```
 
 # TypeScript and Browser
