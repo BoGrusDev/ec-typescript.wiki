@@ -233,6 +233,42 @@ Första gången vi anropade funktionen ställer vi manuellt in typen till strän
 
 # Fetch
 
+Även om fetch inte direkt är en TypeScript del utan en JavaScript del är den mycket förkommande i rena TypeScript applikationer.
+
+Fetch API ger ett gränssnitt för att hämta resurser (inklusive över nätverket). På samma sätt som XMLHttpRequest, men Ftech APIet ger en mer kraftfull och flexibel funktionalitet.
+
+Fetch ger en generell definition av förfrågnings- och svars objekt (och andra saker som är inblandade i nätverksförfrågningar). Detta gör det möjligt för dem att användas överallt där de behövs i framtiden, oavsett om det gäller servicearbetare, Cache API och andra liknande saker som hanterar eller ändrar förfrågningar och svar eller någon form av användningsfall som kan kräva att du skapar egna svar programmässigt.
+
+Det ger också en definition för relaterade begrepp som CORS och HTTP origin header semantics, ersätter deras separata definitioner på andra ställen.
+
+För att göra en förfrågan och hämta en resurs, fetch () -metoden. Den implementeras i flera gränssnitt, särskilt Window and WorkerGlobalScope. Detta gör det tillgängligt i stort sett alla sammanhang som du kanske vill hämta resurser i.
+
+Metoden Fetch () tar ett obligatoriskt argument, vägen till resursen du vill hämta. Det returnerar ett löfte som löser svaret på den förfrågan, oavsett om det är framgångsrikt eller inte. Du kan också valfritt passera i ett init-alternativobjekt som det andra argumentet 
+
+När ett svar har hämtats finns det ett antal metoder tillgängliga för att definiera vad kroppsinnehållet är och hur det ska hanteras 
+
+
+## GET exempel
+````
+let myList: any;
+
+fetch("service/service.php?action=GetList")
+    .then(function(response) {
+        return response.json();
+    })
+    .then(function(data) {
+        myList = data;
+    })  
+    .catch(function (error) {
+        console.log(error);
+    });
+});
+```
+
+## POST exempel
+```
+```
+
 # TypeScript and Browser
 
 # Modules
