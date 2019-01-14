@@ -34,13 +34,13 @@ speak(burger, calories);
 
 Eftersom TypeScript kompileras till JavaScript, och den senare inte har några aning om vilka typer som är, tas de helt bort:
 
-Men om vi försöker göra något olagligt, kommer vi att varna oss om att det finns ett fel i vår kod vid sammanställning. Till exempel:
+Men om vi försöker göra något otillåtet, kommer vi att varna oss om att det finns ett fel i vår kod vid sammanställning. Till exempel:
 
 Här är några av de vanligaste datatyperna:
 
--	Nummer - Alla numeriska värden representeras av taltypen, det finns inte separata definitioner för heltal, floats eller andra.
--	String - Texttypen, precis som i vanilj JS-strängar, kan omges av "singel citat" eller "dubbel citat".
--	Boolean - sant eller felaktigt, med 0 och 1 kommer att orsaka ett kompileringsfel.
+-	**Nummer** - Alla numeriska värden representeras av taltypen, det finns inte separata definitioner för heltal, floats eller andra.
+-	*String* - Texttypen, precis som i vanilj JS-strängar, kan omges av "singel citat" eller "dubbel citat".
+-	***Boolean** - sant eller felaktigt, med 0 och 1 kommer att orsaka ett kompileringsfel.
 -	Any - En variabel med den här typen kan ha dess värde inställt på en sträng, ett tal eller något annat.
 -       Har två möjliga syntaxer: my_arr: number []; eller my_arr: Array <number>.
 -	Void - Används på funktion som inte returnerar någonting.
