@@ -132,13 +132,43 @@ is not assignable to parameter of type 'Food'.
 Property 'name' is missing in type '{ nmae: string; calories: number; }'.
 ```
 
-## Classes
+# Classes
 
 När du bygger storskaliga appar, föredras objektorienterad programmeringstyp av många utvecklare, framför allt på språk som Java eller C #. TypeScript erbjuder ett klasssystem som mycket liknar det på dessa språk, inklusive arv, abstrakta klasser, gränssnitt implementeringar, setters / getters och mycket mer.
 
 Det är också rättvist att nämna att klasserna sedan den senaste uppdateringen (ECMAScript 2015) är inbyggda i vanilj JS och kan användas utan typScript. De två implementeringarna är mycket lika men har sina skillnader, typScript är lite strängare.
 
 Fortsatt med mattemat, här är en enkel TypeScript-klass:
+```
+class Menu {
+  // Our properties:
+  // By default they are public, but can also be private or protected.
+  items: Array<string>;  // The items in the menu, an array of strings.
+  pages: number;         // How many pages will the menu be, a number.
+
+  // A straightforward constructor. 
+  constructor(item_list: Array<string>, total_pages: number) {
+    // The this keyword is mandatory.
+    this.items = item_list;    
+    this.pages = total_pages;
+  }
+
+  // Methods
+  list(): void {
+    console.log("Our menu for today:");
+    for(var i=0; i<this.items.length; i++) {
+      console.log(this.items[i]);
+    }
+  }
+
+} 
+
+// Create a new instance of the Menu class.
+var sundayMenu = new Menu(["pancakes","waffles","orange juice"], 1);
+
+// Call the list method.
+sundayMenu.list();
+```
 
 Den som har skrivit minst en bit av Java eller C # borde hitta denna syntax bekvämt bekant. Detsamma gäller för arv:
 
