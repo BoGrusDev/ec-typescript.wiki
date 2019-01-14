@@ -42,6 +42,8 @@ Här är några av de vanligaste datatyperna:
 -	String - Texttypen, precis som i vanilj JS-strängar, kan omges av "singel citat" eller "dubbel citat".
 -	Boolean - sant eller felaktigt, med 0 och 1 kommer att orsaka ett kompileringsfel.
 -	Any - En variabel med den här typen kan ha dess värde inställt på en sträng, ett tal eller något annat.
+-       Har två möjliga syntaxer: my_arr: number []; eller my_arr: Array <number>.
+-	Void - Används på funktion som inte returnerar någonting.
 
 
 ## Exempel
