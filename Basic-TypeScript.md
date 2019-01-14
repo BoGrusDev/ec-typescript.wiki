@@ -1,4 +1,4 @@
-## Basic
+# Basic
 JavaScript är ganska bra som det är och du kanske undrar. Behöver jag verkligen lära mig TypeScript? Tekniskt behöver du inte lära sig TypeScript för att vara en bra utvecklare, de flesta gör det bra utan det. Men att arbeta med TypeScript har definitivt fördelarna:
 
 
