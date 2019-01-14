@@ -85,7 +85,7 @@ Här är några av de vanligaste datatyperna:
 Interface (gränssnitt) används för att typkontrollera om ett objekt passar en viss struktur. Genom att definiera ett gränssnitt kan vi namnge en viss kombination av variabler, se till att de alltid kommer att gå ihop. När de översätts till JavaScript försvinner gränssnittet - deras enda syfte är att hjälpa till i utvecklingsfasen.
 
 I det följande exemplet definierar vi ett enkelt gränssnitt för att typkontrollera en funktions argument:
-´´´
+```
 // Here we define our Food interface, its properties, and their types.
 interface Food {
     name: string;
@@ -106,7 +106,7 @@ var ice_cream = {
 }
 
 speak(ice_cream);
-´´´
+```
 
 Beställningen av fastigheterna spelar ingen roll. Vi behöver bara de nödvändiga egenskaperna för att vara närvarande och vara den rätta typen. Om något saknas, har fel typ, eller heter annorlunda, kommer kompilatören att varna oss.
 
