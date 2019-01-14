@@ -13,7 +13,8 @@ JavaScript är ganska bra som det är och du kanske undrar. Behöver jag verklig
 En mycket särskiljande egenskap hos TypeScript är stöd för statisk typing. Det betyder att du kan deklarera typerna av variabler, och kompilatorn kommer att se till att de inte tilldelas felaktiga typer av värden. Om typdeklarationer utelämnas kommer de automatiskt att härledas från din kod.
 
 Här är ett exempel. Eventuella variabler, funktionsargument eller returvärde kan ha sin typ definierad vid initialisering:
-`
+
+```
 var burger: string = 'hamburger',     // String 
     calories: number = 300,           // Numeric
     tasty: boolean = true;            // Boolean
@@ -29,7 +30,7 @@ function speak(food: string, energy: number): void {
 }
 
 speak(burger, calories);
-`
+```
 
 Eftersom TypeScript kompileras till JavaScript, och den senare inte har några aning om vilka typer som är, tas de helt bort:
 
