@@ -110,6 +110,28 @@ speak(ice_cream);
 
 Beställningen av fastigheterna spelar ingen roll. Vi behöver bara de nödvändiga egenskaperna för att vara närvarande och vara den rätta typen. Om något saknas, har fel typ, eller heter annorlunda, kommer kompilatören att varna oss.
 
+```
+interface Food {
+    name: string;
+    calories: number;
+}
+
+function speak(food: Food): void{
+  console.log("Our " + food.name + " has " + food.calories + " grams.");
+}
+
+// We've made a deliberate mistake and name is misspelled as nmae.
+var ice_cream = {
+  nmae: "ice cream", 
+  calories: 200
+}
+
+speak(ice_cream);
+main.ts(16,7): error TS2345: Argument of type '{ nmae: string; calories: number; } 
+is not assignable to parameter of type 'Food'. 
+Property 'name' is missing in type '{ nmae: string; calories: number; }'.
+```
+
 ## Classes
 
 När du bygger storskaliga appar, föredras objektorienterad programmeringstyp av många utvecklare, framför allt på språk som Java eller C #. TypeScript erbjuder ett klasssystem som mycket liknar det på dessa språk, inklusive arv, abstrakta klasser, gränssnitt implementeringar, setters / getters och mycket mer.
