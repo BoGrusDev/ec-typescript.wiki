@@ -199,7 +199,7 @@ var menu_for_children = new HappyMeal(["candy","drink","toy"], 1);
 // This time the log message will begin with the special introduction.
 menu_for_children.list();
 ```
-## Generics
+# Generics
 
 Generics är mallar som tillåter samma funktion att acceptera argument av olika olika typer. Att skapa återanvändbara komponenter med hjälp av generics är bättre än att använda vilken datatyp som helst, eftersom generics bevarar de typer av variabler som går in och ut ur dem.
 
@@ -228,8 +228,7 @@ console.log(typeof arrayFromNumber[0])   // number
 
 Första gången vi ringde funktionen ställer vi manuellt in typen till sträng. Detta är inte nödvändigt eftersom kompilatorn kan se vilket argument som har passerat och automatiskt bestämmer vilken typ som passar bäst, som i det andra samtalet. Även om det inte är obligatoriskt, anses typ av typ varje gång anses vara god praxis eftersom kompilatorn kanske inte kan gissa rätt typ i mer komplexa scenarier.
 
-
-## Modules
+# Modules
 
 Ett annat viktigt koncept när man arbetar med stora appar är modularitet. Att ha din kod uppdelad i många små återanvändbara komponenter hjälper ditt projekt att hålla sig organiserat och förståeligt, jämfört med att ha en enda 10000-linjersfil för allt.
 
@@ -237,11 +236,26 @@ TypeScript introducerar en syntax för export och import av moduler, men kan int
 
 Vi kommer att ha två filer. En exporterar en funktion, den andra importen och kallar den.
 
+*** exporter.ts***
+```
+var sayHi = function(): void {
+    console.log("Hello!");
+}
+
+export = sayHi;
+```
+*** importer.ts ****
+```
+import sayHi = require('./exporter');
+sayHi();
+```
+
 Nu måste vi ladda ner require.js och inkludera det i en skript tagg - se hur här. Det sista steget är att sammanställa våra två .ts-filer. En extra parameter måste läggas till för att berätta för TypeScript att vi bygger moduler för require.js (även kallad AMD), i motsats till CommonJS.
 
 ## Third-party Declaration Files
 
 När du använder ett bibliotek som ursprungligen utformades för regelbunden JavaScript, måste vi ange en deklarationsfil för att göra det biblioteket kompatibelt med TypeScript. En deklarationsfil har förlängningen .d.ts och innehåller olika uppgifter om biblioteket och dess API.
+
 
 TypScript-deklarationsfiler skrivs vanligtvis för hand, men det finns en stor chans att biblioteket du behöver redan har en .d.ts. fil skapad av någon annan. DefinitelyTyped är det största offentliga repository, innehållande filer för över tusen bibliotek. Det finns också en populär Node.js-modul för hantering av TypeScript-definitioner som heter Typings.
 
