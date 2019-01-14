@@ -108,7 +108,7 @@ var ice_cream = {
 speak(ice_cream);
 ```
 
-Beställningen av fastigheterna spelar ingen roll. Vi behöver bara de nödvändiga egenskaperna för att vara närvarande och vara den rätta typen. Om något saknas, har fel typ, eller heter annorlunda, kommer kompilatören att varna oss.
+Ordingen spelar ingen roll. Vi behöver bara de nödvändiga egenskaperna för att vara närvarande och vara den rätta typen. Om något saknas, har fel typ, eller heter annorlunda, kommer kompilatören att varna oss.
 
 ```
 interface Food {
@@ -136,7 +136,7 @@ Property 'name' is missing in type '{ nmae: string; calories: number; }'.
 
 När du bygger storskaliga appar, föredras objektorienterad programmeringstyp av många utvecklare, framför allt på språk som Java eller C #. TypeScript erbjuder ett klasssystem som mycket liknar det på dessa språk, inklusive arv, abstrakta klasser, gränssnitt implementeringar, setters / getters och mycket mer.
 
-Det är också rättvist att nämna att klasserna sedan den senaste uppdateringen (ECMAScript 2015) är inbyggda i vanilj JS och kan användas utan typScript. De två implementeringarna är mycket lika men har sina skillnader, typScript är lite strängare.
+Klasserna är sedan ECMAScript 2015 inbyggda i vanilj JS och kan användas utan typScript. De två implementeringarna är mycket lika men har sina skillnader, typScript är lite strängare.
 
 Fortsatt med mattemat, här är en enkel TypeScript-klass:
 ```
@@ -226,7 +226,14 @@ console.log(arrayFromNumber[0]);         // 42
 console.log(typeof arrayFromNumber[0])   // number
 ```
 
-Första gången vi ringde funktionen ställer vi manuellt in typen till sträng. Detta är inte nödvändigt eftersom kompilatorn kan se vilket argument som har passerat och automatiskt bestämmer vilken typ som passar bäst, som i det andra samtalet. Även om det inte är obligatoriskt, anses typ av typ varje gång anses vara god praxis eftersom kompilatorn kanske inte kan gissa rätt typ i mer komplexa scenarier.
+Första gången vi anropade funktionen ställer vi manuellt in typen till sträng. Detta är inte nödvändigt eftersom kompilatorn kan se vilket argument som har passerat och automatiskt bestämmer vilken typ som passar bäst, som i det andra samtalet. Även om det inte är obligatoriskt, anses typ av typ varje gång anses vara god praxis eftersom kompilatorn kanske inte kan gissa rätt typ i mer komplexa scenarier.
+
+
+# Promisses
+
+# Fetch
+
+# TypeScript and Browser
 
 # Modules
 
