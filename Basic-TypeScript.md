@@ -44,12 +44,12 @@ Här är några av de vanligaste datatyperna:
 -	Any - En variabel med den här typen kan ha dess värde inställt på en sträng, ett tal eller något annat.
 
 
-## Type annotations
-### string
+### Exempel
+#### string
 * let firstName:string = "Kalle";
 * let lastName:string = "Karlsson";
 
-### number
+#### number
 * let age: number = 40:
 * let price: number = 525.50;
 * let goals = 123;
@@ -58,7 +58,7 @@ Här är några av de vanligaste datatyperna:
 * let allIsOK: boolean = false;
 * let allIsOk: boolean = true;
 
-### array
+#### array
 * let goal: goal[] = [4, 7, 12];
 * let namn: Array<string>;
 * let products: Array<myObject>
@@ -67,15 +67,18 @@ Här är några av de vanligaste datatyperna:
 * let notSure: any = 4;
 * notSure = "maybe a string instead";
 * notSure = false; // okay, definitely a boolean
-### enum
-### void
-### tuple
-### null and undefined
-### never
-#type assertions
 
+#### enum
 
+#### void
 
+#### tuple
+
+#### null and undefined
+
+#### never
+
+## type assertions
 
 ## Interfaces
 
