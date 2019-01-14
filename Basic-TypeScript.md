@@ -171,7 +171,34 @@ sundayMenu.list();
 ```
 
 Den som har skrivit minst en bit av Java eller C # borde hitta denna syntax bekvämt bekant. Detsamma gäller för arv:
+```
+class HappyMeal extends Menu {
+  // Properties are inherited
 
+  // A new constructor has to be defined.
+  constructor(item_list: Array<string>, total_pages: number) {
+    // In this case we want the exact same constructor as the parent class (Menu), 
+    // To automatically copy it we can call super() - a reference to the parent's constructor.
+    super(item_list, total_pages);
+  }
+
+  // Just like the properties, methods are inherited from the parent.
+  // However, we want to override the list() function so we redefine it.
+  list(): void{
+    console.log("Our special menu for children:");
+    for(var i=0; i<this.items.length; i++) {
+      console.log(this.items[i]);
+    }
+
+  }
+}
+
+// Create a new instance of the HappyMeal class.
+var menu_for_children = new HappyMeal(["candy","drink","toy"], 1);
+
+// This time the log message will begin with the special introduction.
+menu_for_children.list();
+```
 ## Generics
 
 Generics är mallar som tillåter samma funktion att acceptera argument av olika olika typer. Att skapa återanvändbara komponenter med hjälp av generics är bättre än att använda vilken datatyp som helst, eftersom generics bevarar de typer av variabler som går in och ut ur dem.
