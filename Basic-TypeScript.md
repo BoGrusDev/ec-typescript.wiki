@@ -1,3 +1,15 @@
+## Basic
+JavaScript är ganska bra som det är och du kanske undrar. Behöver jag verkligen lära mig TypeScript? Tekniskt behöver du inte lära sig TypeScript för att vara en bra utvecklare, de flesta gör det bra utan det. Men att arbeta med TypeScript har definitivt fördelarna:
+
+
+* På grund av den statiska typningen är kod som skrivs i TypeScript mer förutsägbar och är i allmänhet lättare att felsöka.
+* Gör det enklare att organisera kodbasen för mycket stora och komplicerade appar tack vare moduler, namn områden och starkt OOP-stöd.
+* TypeScript har ett kompileringssteg till JavaScript som fångar alla typer av fel innan de når runtime och bryter något.
+* Det kommande Angular 2-ramverket är skrivet i TypeScript och det rekommenderas att utvecklare använder språket i sina projekt också.
+* Angular 2 är en av de hetaste ramarna just nu och använder TypeScript som språk.
+
+
+
 ## Type annotations
 ### string
 * let firstName:string = "Kalle";
