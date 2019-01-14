@@ -80,10 +80,47 @@ Här är några av de vanligaste datatyperna:
 
 ### never
 
-# type assertions
+Interface
 
-# Interfaces
+Interface (gränssnitt) används för att typkontrollera om ett objekt passar en viss struktur. Genom att definiera ett gränssnitt kan vi namnge en viss kombination av variabler, se till att de alltid kommer att gå ihop. När de översätts till JavaScript försvinner gränssnittet - deras enda syfte är att hjälpa till i utvecklingsfasen.
 
-# Function
+I det följande exemplet definierar vi ett enkelt gränssnitt för att typkontrollera en funktions argument:
 
-# Classes
+Beställningen av fastigheterna spelar ingen roll. Vi behöver bara de nödvändiga egenskaperna för att vara närvarande och vara den rätta typen. Om något saknas, har fel typ, eller heter annorlunda, kommer kompilatören att varna oss.
+
+## Classes
+
+När du bygger storskaliga appar, föredras objektorienterad programmeringstyp av många utvecklare, framför allt på språk som Java eller C #. TypeScript erbjuder ett klasssystem som mycket liknar det på dessa språk, inklusive arv, abstrakta klasser, gränssnitt implementeringar, setters / getters och mycket mer.
+
+Det är också rättvist att nämna att klasserna sedan den senaste uppdateringen (ECMAScript 2015) är inbyggda i vanilj JS och kan användas utan typScript. De två implementeringarna är mycket lika men har sina skillnader, typScript är lite strängare.
+
+Fortsatt med mattemat, här är en enkel TypeScript-klass:
+
+Den som har skrivit minst en bit av Java eller C # borde hitta denna syntax bekvämt bekant. Detsamma gäller för arv:
+
+## Generics
+
+Generics är mallar som tillåter samma funktion att acceptera argument av olika olika typer. Att skapa återanvändbara komponenter med hjälp av generics är bättre än att använda vilken datatyp som helst, eftersom generics bevarar de typer av variabler som går in och ut ur dem.
+
+Ett snabbt exempel skulle vara ett manus som tar emot ett argument och returnerar en array som innehåller samma argument.
+
+Första gången vi ringde funktionen ställer vi manuellt in typen till sträng. Detta är inte nödvändigt eftersom kompilatorn kan se vilket argument som har passerat och automatiskt bestämmer vilken typ som passar bäst, som i det andra samtalet. Även om det inte är obligatoriskt, anses typ av typ varje gång anses vara god praxis eftersom kompilatorn kanske inte kan gissa rätt typ i mer komplexa scenarier.
+
+
+## Modules
+
+Ett annat viktigt koncept när man arbetar med stora appar är modularitet. Att ha din kod uppdelad i många små återanvändbara komponenter hjälper ditt projekt att hålla sig organiserat och förståeligt, jämfört med att ha en enda 10000-linjersfil för allt.
+
+TypeScript introducerar en syntax för export och import av moduler, men kan inte hantera den faktiska anslutningen mellan filer. För att aktivera externa moduler TS är beroende av tredjepartsbibliotek: require.js för webbläsarprogram och CommonJS för Node.js. Låt oss ta en titt på ett enkelt exempel på TypeScript-moduler med require.js:
+
+Vi kommer att ha två filer. En exporterar en funktion, den andra importen och kallar den.
+
+Nu måste vi ladda ner require.js och inkludera det i en skript tagg - se hur här. Det sista steget är att sammanställa våra två .ts-filer. En extra parameter måste läggas till för att berätta för TypeScript att vi bygger moduler för require.js (även kallad AMD), i motsats till CommonJS.
+
+## Third-party Declaration Files
+
+När du använder ett bibliotek som ursprungligen utformades för regelbunden JavaScript, måste vi ange en deklarationsfil för att göra det biblioteket kompatibelt med TypeScript. En deklarationsfil har förlängningen .d.ts och innehåller olika uppgifter om biblioteket och dess API.
+
+TypScript-deklarationsfiler skrivs vanligtvis för hand, men det finns en stor chans att biblioteket du behöver redan har en .d.ts. fil skapad av någon annan. DefinitelyTyped är det största offentliga repository, innehållande filer för över tusen bibliotek. Det finns också en populär Node.js-modul för hantering av TypeScript-definitioner som heter Typings.
+
+Om du fortfarande behöver skriva en förklaringsfil själv kommer den här guiden att komma igång.
