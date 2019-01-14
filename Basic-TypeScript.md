@@ -230,6 +230,12 @@ Första gången vi anropade funktionen ställer vi manuellt in typen till strän
 
 
 # Promisses
+Promisses är en mycket väsentlig del i TypeScript i de senaste versioner, och är en av grundstenarna att förenkla och skriva ”bättre” kod. 
+
+Ett Promise (löfte) är ett objekt som representerar eventuell slutförande eller misslyckande av en asynkron operation. Eftersom de flesta är användare av redan skapade promisses löften, kommer först här beskrivas hur man använder redan skapade Promisses. 
+
+I huvudsak är en Promisses ett återkommande objekt som du kopplar en callback, i stället för att kopplade den till en funktion.
+
 
 # Fetch
 
