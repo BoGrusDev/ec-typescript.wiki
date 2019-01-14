@@ -60,7 +60,7 @@ Här är några av de vanligaste datatyperna:
 * let allIsOK: boolean = false;
 * let allIsOk: boolean = true;
 
-#### array
+### array
 * let goal: goal[] = [4, 7, 12];
 * let namn: Array<string>;
 * let products: Array<myObject>
@@ -80,11 +80,33 @@ Här är några av de vanligaste datatyperna:
 
 ### never
 
-Interface
+# Interface
 
 Interface (gränssnitt) används för att typkontrollera om ett objekt passar en viss struktur. Genom att definiera ett gränssnitt kan vi namnge en viss kombination av variabler, se till att de alltid kommer att gå ihop. När de översätts till JavaScript försvinner gränssnittet - deras enda syfte är att hjälpa till i utvecklingsfasen.
 
 I det följande exemplet definierar vi ett enkelt gränssnitt för att typkontrollera en funktions argument:
+´´´
+// Here we define our Food interface, its properties, and their types.
+interface Food {
+    name: string;
+    calories: number;
+}
+
+// We tell our function to expect an object that fulfills the Food interface. 
+// This way we know that the properties we need will always be available.
+function speak(food: Food): void{
+  console.log("Our " + food.name + " has " + food.calories + " calories.");
+}
+
+// We define an object that has all of the properties the Food interface expects.
+// Notice that types will be inferred automatically.
+var ice_cream = {
+  name: "ice cream", 
+  calories: 200
+}
+
+speak(ice_cream);
+´´´
 
 Beställningen av fastigheterna spelar ingen roll. Vi behöver bara de nödvändiga egenskaperna för att vara närvarande och vara den rätta typen. Om något saknas, har fel typ, eller heter annorlunda, kommer kompilatören att varna oss.
 
