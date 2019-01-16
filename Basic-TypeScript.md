@@ -300,7 +300,7 @@ var param:any  =  {};
         console.log(error.message);
     });
 }
-```
+````
 
 # TypeScript and Browser
 
