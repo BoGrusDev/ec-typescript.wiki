@@ -1,7 +1,7 @@
 ## Utveckla en Valuta räknare för en demo till kund
 *Detta är de förutsättningar vi har, att plocka ihop det är eran uppgift.*
 
-### Skapa en JSON fil med med innehållande valuta kurser
+### Skapa en JSON fil med innehållande valutakurser
 * GBP, Brittiska pund , 11.55
 * USD, Amerikanska dollar, 8.98
 * SEK, Svenska kronor, 1.00
