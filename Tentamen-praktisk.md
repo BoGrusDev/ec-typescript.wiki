@@ -1,4 +1,4 @@
-## Utveckla en Valuta räknare följande TypeScript App för en demo till kund
+## Utveckla en Valuta räknare för en demo till kund
 *Detta är de förutsättningar vi har, att plocka ihop det är eran uppgift)
 
 ### Skapa en JSON fil med med innehållande valuta kurser
@@ -8,9 +8,27 @@
 * CHF, Schweiziska franc, 9.08
 * CNY, Kinesiska ytan, 1.33
 
+### GUI och funktionalitet
 * Skriv ett enkelt gränstitt där valuta kod från och till anges samt belopp.
 * Beräkna vad svaret:
 * Exempel:
+  * Från: SEK 
+  * Till: USD
+  * Belopp: 100 (SEK)
+  * Ger svaret: 11,13 (USD)
+* Ny beräkning ska kunna ske direkt
+
+### App ska skrivas i TypeScript
+* Valutor hämtas via fetch
+* Lagras i en class
+
+
+
+
+  
+
+
+
  
 
 
