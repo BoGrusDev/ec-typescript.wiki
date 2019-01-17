@@ -1,5 +1,5 @@
 ## Utveckla en Valuta räknare för en demo till kund
-*Detta är de förutsättningar vi har, att plocka ihop det är eran uppgift)
+*Detta är de förutsättningar vi har, att plocka ihop det är eran uppgift.*
 
 ### Skapa en JSON fil med med innehållande valuta kurser
 * GBP, Brittiska pund , 11.55
